@@ -58,3 +58,5 @@ This project provides a complete, well-documented workflow for predicting the pr
 The notebook reports overall accuracy, detailed classification metrics, and visualizes the confusion matrix for model performance interpretation.
 
 ---
+
+Author: Abdullah Sakeeb    
