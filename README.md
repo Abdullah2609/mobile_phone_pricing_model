@@ -17,7 +17,6 @@ This project provides a complete, well-documented workflow for predicting the pr
 - **Preprocessing:** Standardization and train-test splitting for robust modeling.
 - **Modeling:** Random Forest classifier for multi-class price prediction.
 - **Evaluation:** Accuracy, classification report, and confusion matrix visualizations.
-- **Readable Code:** Human-friendly comments and markdown explanations throughout.
 
 ---
 
